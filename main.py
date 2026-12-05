@@ -14,7 +14,7 @@ def place_from_stack(stack):
         i = random.randint(0, len(stack)-1)
         tile = stack.pop(i)
 
-        print(f"placez {tile.upper()} ({len(stack)} left)")
+        print(f"placez {tile} ({len(stack)} left)")
         prompt = place(tile)
 
         if prompt.lower() == "n":
@@ -69,6 +69,11 @@ for instruction in config["instructions"]:
         case "place_ville":
             print("placez la ville au centre de la carte")
             place("graan_holtgard")
+
+        case "place_bridge":
+            bridge = args["bridge"]
+            print(f"placez le pont {bridge}")
+            place(bridge)
 
         case "place_village":
             village = args["village"]

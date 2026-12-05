@@ -37,14 +37,10 @@
 			"super_port": 1,
 			"riviere_plaine_1": 2,
 			"riviere_plaine_1_coin": 1,
-			"riviere_plaine_1_pont": 1,
 			"riviere_plaine_2": 1,
-			"riviere_plaine_2_pont": 1,
 			"riviere_plaine_source": 1,
 			"riviere_foret_1": 2,
 			"riviere_foret_1_coin": 1,
-			"riviere_foret_1_pont": 1,
-			"riviere_foret_2_pont": 1,
 			"riviere_foret_2": 1,
 			"riviere_foret_source": 1
 		},
@@ -161,8 +157,54 @@
 			}
 		},
 		{
-			"command": "place_all",
+			"command": "place_bridge",
 			"args":{
+				"bridge": "riviere_plaine_2_pont"
+			}
+		},
+		{
+			"command": "place",
+			"args":{
+				"n": 2,
+				"stack": "eau"
+			}
+		},
+		{
+			"command": "place_bridge",
+			"args":{
+				"bridge": "riviere_foret_2_pont"
+			}
+		},
+		{
+			"command": "place",
+			"args":{
+				"n": 3,
+				"stack": "eau"
+			}
+		},
+		{
+			"command": "place_bridge",
+			"args":{
+				"bridge": "riviere_plaine_1_pont"
+			}
+		},
+		{
+			"command": "place",
+			"args":{
+				"n": 3,
+				"stack": "eau"
+			}
+		},
+		{
+			"command": "place_bridge",
+			"args":{
+				"bridge": "riviere_foret_1_pont"
+			}
+		},
+		{
+			"command": "place",
+			"args":{
+				"n": 3,
 				"stack": "eau"
 			}
 		},
